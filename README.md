@@ -1,4 +1,4 @@
-# Ejercicio Práctico N°6 - SQL DDL, DML y Consultas de Agregación
+# Ejercicio Práctico - SQL: Llaves, DDL/DML y Consultas de Agregación
 
 ## Descripción
 
